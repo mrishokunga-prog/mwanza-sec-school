@@ -1,0 +1,507 @@
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #263746;
+}
+
+:root {
+    --navy: #102c46;
+    --blue: #174d70;
+    --gold: #e5b65b;
+    --light: #f4f7fa;
+    --white: #ffffff;
+}
+
+section {
+    scroll-margin-top: 85px;
+}
+
+/* HEADER */
+header {
+    background: var(--navy);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 7%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo h2 {
+    color: var(--gold);
+    font-size: 27px;
+    letter-spacing: 2px;
+}
+
+.logo p {
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+.menu-btn {
+    display: none;
+    color: white;
+    background: none;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* HERO SECTION */
+.hero {
+    min-height: 600px;
+    background:
+        linear-gradient(rgba(5, 24, 40, 0.78),
+        rgba(5, 24, 40, 0.78)),
+        url("https://3.bp.blogspot.com/-nxRU17rBhGM/VL1SBPXTTKI/AAAAAAAABUc/mPoKrn50lEoUYbLtSLEGkVUT617QwJj6wCPcBGAYYCw/s1600/MWASECO.JPG");
+
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 70px 8%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.welcome {
+    color: var(--gold);
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.hero h3 {
+    color: var(--gold);
+    margin-bottom: 15px;
+}
+
+.hero-content > p:not(.welcome) {
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 25px;
+    background: var(--gold);
+    color: var(--navy);
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    margin: 5px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+.btn-light {
+    background: transparent;
+    color: white;
+    border: 1px solid white;
+}
+
+/* GENERAL SECTION */
+.section {
+    padding: 80px 8%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title p:first-child {
+    color: #b17d28;
+    font-weight: bold;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.section-title h2 {
+    font-size: 35px;
+    color: var(--navy);
+    margin: 10px 0;
+}
+
+/* ABOUT */
+.about-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.about-image img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.about-text h2 {
+    color: var(--navy);
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    margin-bottom: 15px;
+    color: #586b78;
+}
+
+.text-link {
+    color: #b17d28;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* ACADEMICS */
+.academics {
+    background: var(--light);
+}
+
+.form-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.form-card {
+    background: white;
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: 10px;
+    border-bottom: 4px solid var(--gold);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+    transition: 0.3s;
+}
+
+.form-card:hover {
+    transform: translateY(-8px);
+}
+
+.form-card h3 {
+    color: var(--blue);
+    margin-bottom: 15px;
+}
+
+.subjects {
+    margin-top: 45px;
+    background: var(--navy);
+    padding: 35px;
+    color: white;
+    border-radius: 10px;
+}
+
+.subjects h2 {
+    margin-bottom: 20px;
+    color: var(--gold);
+}
+
+.subject-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.subject-list span {
+    background: #ffffff18;
+    border: 1px solid #ffffff50;
+    padding: 9px 17px;
+    border-radius: 25px;
+}
+
+.subject-note {
+    margin-top: 18px;
+    font-size: 12px;
+    color: #d5e0e7;
+}
+
+/* GALLERY */
+.gallery-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.gallery-item {
+    background: white;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.gallery-item img:hover {
+    transform: scale(1.05);
+}
+
+.gallery-item h3 {
+    padding: 18px;
+    color: var(--navy);
+}
+
+/* JOINING FORM */
+.joining {
+    background: var(--light);
+}
+
+#joiningForm {
+    max-width: 850px;
+    margin: auto;
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.input-group label {
+    font-weight: bold;
+    color: var(--navy);
+    font-size: 14px;
+}
+
+.input-group input,
+.input-group select,
+.input-group textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccd5dc;
+    border-radius: 5px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+}
+
+.input-group input:focus,
+.input-group select:focus,
+.input-group textarea:focus {
+    outline: none;
+    border-color: var(--blue);
+    box-shadow: 0 0 0 3px rgba(23,77,112,0.12);
+}
+
+.full {
+    grid-column: 1 / -1;
+}
+
+.check-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 13px !important;
+}
+
+.check-label input {
+    width: auto;
+    margin-top: 4px;
+}
+
+.submit-btn {
+    grid-column: 1 / -1;
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    background: var(--navy);
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background: var(--gold);
+    color: var(--navy);
+}
+
+#formMessage {
+    grid-column: 1 / -1;
+    text-align: center;
+    font-weight: bold;
+    color: #187344;
+}
+
+/* CONTACT */
+.contact {
+    background: white;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    text-align: center;
+}
+
+.contact-container div {
+    padding: 30px 15px;
+    background: var(--light);
+    border-radius: 8px;
+}
+
+.contact-container h3 {
+    color: var(--blue);
+    margin-bottom: 10px;
+}
+
+/* FOOTER */
+footer {
+    background: #081d30;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+footer h2 {
+    color: var(--gold);
+    margin-bottom: 8px;
+}
+
+footer p {
+    font-size: 13px;
+    margin: 5px;
+}
+
+.disclaimer {
+    color: #aebdca;
+    font-size: 11px;
+    margin-top: 15px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 900px) {
+    .form-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+}
+
+@media (max-width: 650px) {
+    header {
+        padding: 12px 5%;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: var(--navy);
+        flex-direction: column;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    .hero {
+        min-height: 500px;
+        padding: 50px 6%;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .section {
+        padding: 60px 6%;
+    }
+
+    .section-title h2 {
+        font-size: 28px;
+    }
+
+    .about-container,
+    .gallery-container,
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .form-container {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    #joiningForm {
+        grid-template-columns: 1fr;
+        padding: 25px 18px;
+    }
+
+    .full,
+    .submit-btn,
+    #formMessage {
+        grid-column: 1;
+    }
+}
+
+@media (max-width: 400px) {
+    .form-container {
+        grid-template-columns: 1fr;
+    }
+}
